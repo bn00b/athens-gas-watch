@@ -1,10 +1,10 @@
 {
-  "updated": "2026-11-29",
-  "generatedAt": "2026-11-29T18:57:12Z",
+  "updated": "2026-11-30",
+  "generatedAt": "2026-11-30T23:49:39Z",
   "aaa": {
-    "regular": 3.0323,
-    "mid": 3.4951,
-    "premium": 3.9441,
-    "diesel": 5.1302
+    "regular": 3.0194,
+    "mid": 3.4831,
+    "premium": 3.9242,
+    "diesel": 5.1112
   }
 }
